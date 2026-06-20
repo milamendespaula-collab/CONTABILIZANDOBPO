@@ -1,0 +1,6 @@
+{
+  "name": "Simples Apuração RTC",
+  "description": "Ferramenta para contadores apurarem créditos e débitos de IBS/CBS (Reforma Tributária - LC 214/2025) e gerarem relatórios assistidos por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
